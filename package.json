@@ -1,0 +1,14 @@
+{
+  "name": "alive-store-api",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Public REST API v1 for Alive Theme Store and Live Avatars (sanitized, CORS-enabled, zero sensitive data)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node public-api.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
